@@ -1,0 +1,49 @@
+{
+    "records": 5,
+    "matched": 1,
+    "bytes": 90,
+    "protocols_count": 4,
+    "protocols": [
+        {
+            "name": "ethernet",
+            "frames": 1,
+            "bytes": 90
+        },
+        {
+            "name": "ipv6",
+            "frames": 1,
+            "bytes": 90
+        },
+        {
+            "name": "tcp",
+            "frames": 1,
+            "bytes": 90
+        },
+        {
+            "name": "vlan",
+            "frames": 1,
+            "bytes": 90
+        }
+    ],
+    "endpoints_count": 2,
+    "endpoints": [
+        {
+            "name": "2001:db8::1",
+            "frames": 1,
+            "bytes": 90
+        },
+        {
+            "name": "2001:db8::2",
+            "frames": 1,
+            "bytes": 90
+        }
+    ],
+    "flows_count": 1,
+    "flows": [
+        {
+            "name": "tcp [7, 42] [2001:db8::1]:44000 <-> [2001:db8::2]:443",
+            "frames": 1,
+            "bytes": 90
+        }
+    ]
+}
